@@ -1,0 +1,39 @@
+{
+  "name": "FitZone GYM - نظام إدارة الاشتراكات",
+  "short_name": "FitZone GYM",
+  "description": "نظام إدارة اشتراكات الجيم الذكي - سجل واحصل على كود اشتراكك الفوري",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "orientation": "portrait-primary",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["fitness", "sports", "business"],
+  "shortcuts": [
+    {
+      "name": "تسجيل دخول",
+      "url": "/?action=login",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "عروض الجيم",
+      "url": "/?action=offers",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
